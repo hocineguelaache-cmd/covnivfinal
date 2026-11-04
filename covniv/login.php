@@ -75,8 +75,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST["submit"])) {
                         // Set cookies if "Remember Me" is checked
                         if ($rememberMe) {
                             $cookie_expiry = time() + (30 * 24 * 60 * 60); // 30 days
-                            setcookie("user_id", $user["user_id"], $cookie_expiry, "/", "", true, true);
-                            setcookie("prenom", $user_info["prenom"], $cookie_expiry, "/", "", true, true);
+                        
                         }
                         
                         header("Location: principal.php");
