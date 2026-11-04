@@ -1,0 +1,5 @@
+covniv/uploads/profile_pictures/*
+!covniv/uploads/profile_pictures/.gitkeep
+desktop.ini
+*.desktop
+.env
