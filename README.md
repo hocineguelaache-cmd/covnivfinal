@@ -1,4 +1,7 @@
 # UniCovoiturage
+Projet Universitaire — 2ème année ING (Module pluridisciplinaire)
+
+Université Abderrahmane Mira de Béjaïa | Faculté des Sciences Exactes | Département Informatique
 
 Application web de covoiturage pour les étudiants de l'Université Abderrahmane Mira de Béjaïa (campus d'El Kseur, Aboudaou et Targa Ouzemour).
 
